@@ -812,9 +812,10 @@ try {
 
 **Error-Based Injection Test 1:**
 
-*Postman Request:*
+*Web-Ansicht:*
 ![Error Attack 1 frontend](data/Images/Screenshots_attack/error_01.png)
 
+*Postman Request:*
 ![Error Attack 1 postman](data/Images/Screenshots_attack/error_01_postman.png)
 
 *Backend-Log:*
@@ -822,9 +823,10 @@ try {
 
 **Error-Based Injection Test 2:**
 
-*Postman Request:*
+*Web-Ansicht:*
 ![Error Attack 2 Request](data/Images/Screenshots_attack/error_02.png)
 
+*Postman Request:*
 ![Error Attack 2 postman](data/Images/Screenshots_attack/error_02_postman.png)
 
 *Backend-Log:*
