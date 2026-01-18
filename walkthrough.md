@@ -203,6 +203,7 @@ SELECT * FROM users;
 **Schritt 2:** Neue Collection erstellen:
 1. Klicke auf "Collections" → Klicke auf das "+" → "Blank Collection"
 
+**Neue Collection erstellen:**
 ![Postman_01](data/Images/Postman_tutorial/postman_01.png)
 
 ### 2.8 Testbenutzer anlegen (falls nicht vorhanden)
@@ -220,8 +221,11 @@ In Postman einen neuen Request erstellen:
   "email": "test@example.com"
 }
 ```
+
+**Request-Body für Registrierung:**
 ![Postman 7](data/Images/Postman_tutorial/postman_07.png)
 
+**Erfolgreiche Registrierung:**
 ![Postman 6](data/Images/Postman_tutorial/postman_06.png)
 
 
@@ -233,12 +237,16 @@ In Postman einen neuen Request erstellen:
 5. Headers Tab: `Content-Type` = `application/json`
 6. Body Tab → "raw" → "JSON" auswählen
 
+**Neuen Request hinzufügen:**
 ![Postman_02](data/Images/Postman_tutorial/postman_02.png)
 
+**Request-Name und Method festlegen:**
 ![Postman_03](data/Images/Postman_tutorial/postman_03.png)
 
+**URL und Headers konfigurieren:**
 ![Postman_04](data/Images/Postman_tutorial/postman_04.png)
 
+**Body-Tab auf raw/JSON setzen:**
 ![Postman_05](data/Images/Postman_tutorial/postman_05.png)
 
 
@@ -314,6 +322,7 @@ String sql = "SELECT * FROM users WHERE username = '" + loginUser.getUsername()
 - Klicke auf "Send"
 - Erwartete Antwort: `200 OK` mit User-Daten im Response Body
 
+**Login Bypass Request in Postman:**
 ![Postman](data/Images/Postman_tutorial/postman_login_bypass_01.png)
 
 ### Resultierende SQL-Query
@@ -376,6 +385,7 @@ Der `--` Kommentar in SQL benötigt **ein Leerzeichen danach**, um korrekt zu fu
 }
 ```
 
+**Comment Bypass Request in Postman:**
 ![Postman](data/Images/Postman_tutorial/postman_login_bypass_02.png)
 
 ### Resultierende SQL-Query
@@ -470,6 +480,8 @@ Wenn 5 Spalten funktionieren:
   "password": "x"
 }
 ```
+
+**UNION-Based Data Extraction in Postman:**
 ![Postman](data/Images/Postman_tutorial/postman_data_extraction.png)
 
 
@@ -576,10 +588,10 @@ Mit neuem Passwort einloggen:
 ![Update Attack 4a Log](data/Images/Screenshots_attack/update_01_a_log.png)
 
 
-*Datenbank:*
+*Datenbank nach der Manipulation:*
 ![Update Attack 4a Extra](data/Images/Screenshots_attack/update_03_a.png)
 
-*Passwort-Verifizierung:*
+*Login-Verifizierung mit neuem Passwort:*
 ![Update Attack 4a verification](data/Images/Postman_tutorial/postman_password_change_verification.png)
 
 #### Resultierende SQL-Query
@@ -867,10 +879,12 @@ Um die Konsole auf der Webseite zu sehen: Rechtsklick auf eine Stelle der Websei
 - Achte darauf, auf welchem Port dein Backend und Frontend läuft (solltest du parallel noch andere Web-Projekte laufen haben, könnten diese die Ports bereits verwenden).
 - In deinem Backend-Log kannst du den Backend-Port finden:
 
+**Backend-Port im Terminal finden:**
 ![400 Bad Request Backend](data/Images/Setup/400_bad_request_backend.png)
 
 - In deinem Frontend-Log kannst du den Frontend-Port finden
 
+**Frontend-Port im Terminal finden:**
 ![400 Bad Request Frontend](data/Images/Setup/400_bad_request_frontend.png)
 
 ---
@@ -891,12 +905,16 @@ Um die Konsole auf der Webseite zu sehen: Rechtsklick auf eine Stelle der Websei
 
 ### Screenshot-Dokumentation
 
+**Import-Button in Postman:**
 ![Postman Import 1](data/Images/Setup/postman_import_01.png)
 
+**JSON-Datei auswählen oder Inhalt einfügen:**
 ![Postman Import 2](data/Images/Setup/postman_import_02.png)
 
+**Import bestätigen:**
 ![Postman Import 3](data/Images/Setup/postman_import_03.png)
 
+**Importierte Collection in der Sidebar:**
 ![Postman Import 4](data/Images/Setup/postman_import_04.png)
 
 ### Hinweis
@@ -909,4 +927,5 @@ Um die Konsole auf der Webseite zu sehen: Rechtsklick auf eine Stelle der Websei
 ## Das Tutorial hast du überstanden! 
 (Wir entschuldigen uns für alles davor.)
 
+**Danke fürs Durchhalten:**
 ![Thank you](data/Images/Setup/thank_you.gif)
