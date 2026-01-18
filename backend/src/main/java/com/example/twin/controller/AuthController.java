@@ -36,7 +36,11 @@ public class AuthController {
                 return ResponseEntity.ok(users.get(0));
             }
         } catch (Exception e) {
+            // VULNERABLE: Sending detailed error messages to the client
+            // This exposes database structure, query details, and system information
             e.printStackTrace();
+            return ResponseEntity.status(HttpStatus.INTERNAL_SERVER_ERROR)
+                    .body("Database Error: " + e.getMessage() + "\n\nExecuted Query: " + sql);
         }
         return ResponseEntity.status(HttpStatus.UNAUTHORIZED).build();
     }
